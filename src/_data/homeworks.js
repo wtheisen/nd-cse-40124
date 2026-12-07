@@ -12,7 +12,8 @@ module.exports = async function() {
     require('./schedule.js')()
   ]);
   const rows = assignmentByNumber(assignments, 'Homework');
-  const numbers = new Set([...scheduledNumbers(schedule, 'Homework').keys(), ...rows.keys()]);
+  const titles = scheduledNumbers(schedule, 'Homework');
+  const numbers = new Set([...titles.keys(), ...rows.keys()]);
 
   const homeworks = [...numbers].sort((a, b) => a - b).map(num => {
     const numberStr = String(num).padStart(2, '0');
@@ -23,6 +24,7 @@ module.exports = async function() {
       numberStr,
       assignmentName,
       assignmentDisplay: `Homework ${numberStr}`,
+      title: titles.get(num) || '',
       link,
       opensCopy,
       canvasLink: '',

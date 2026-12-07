@@ -156,7 +156,7 @@
                                 {% if assessment_page %}
                                     <a href="{{ assessment_page }}" class="label label-{{ assignment_label }}">{{ assignment }}</a>
                                 {% elif assignment | labPage %}
-                                    <a href="{{ assignment | labPage }}" class="label label-lab">{{ assignment }}</a>
+                                    <a href="{{ assignment | labPage }}" class="label label-{{ 'caution' if (assignment | lower | startswith('homework')) else 'lab' }}">{{ assignment }}</a>
                                 {% elif assignment_resource and assignment_resource.link and not is_lab_or_homework_or_reading %}
                                     {% set assignment_type = (assignment_resource.type if assignment_resource.type else '') | lower %}
                                     {% if assignment_label == 'caution' %}

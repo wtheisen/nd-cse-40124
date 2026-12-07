@@ -11,7 +11,7 @@ fail() { echo "ERROR: $*"; exit 1; }
 
 [ -s index.html ] || fail "required page index.html is missing or empty"
 grep -q 'table class="table[^"]*schedule\|class="schedule' index.html || fail "home page has no schedule table"
-grep -q 'lab_01.html' index.html || fail "home page schedule does not link Lab 01 (schedule sheet empty?)"
+grep -Eq '(lab|homework)_01.html' index.html || fail "home page schedule does not link Homework 01 or Lab 01 (schedule sheet empty?)"
 grep -q 'oh-calendar' index.html || fail "home page has no office hours calendar (semester info sheet empty?)"
 
 # Every local .html page linked from the home page must exist.

@@ -7,7 +7,7 @@ permalink: "homework_{{ hw.numberStr }}.html"
 layout: base.njk
 tags: homework
 eleventyComputed:
-  title: "Homework {{ hw.numberStr }} (5 pts.)"
+  title: "Homework {{ hw.numberStr }}{% if hw.title %}: {{ hw.title }}{% endif %} (10 pts.)"
 icon: fa-book
 navigation:
   - name: "Home"
@@ -21,7 +21,7 @@ navigation:
 
 <h2>Task 1: Notebook</h2>
 
-<p>Open the assignment in Google Colab, save a copy to your Drive, and complete the questions and code cells in the notebook.</p>
+<p>Open the homework in Google Colab (the button below opens your own copy), complete the questions and code cells, and submit it by midnight on its due date (listed in the schedule).</p>
 
 {% if document_link %}
 <div class="alert alert-success">

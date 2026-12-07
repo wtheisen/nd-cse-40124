@@ -560,10 +560,10 @@ module.exports = function(eleventyConfig) {
     return `${kind}_${number}.html${match[3] ? '#solutions' : ''}`;
   });
 
-  // A schedule topic like "Lab 03 - sklearn" links to lab_03.html
+  // A schedule entry like "Lab 03 - sklearn" or "Homework 03 - Taxi" links to lab_03.html / homework_03.html
   eleventyConfig.addFilter("labPage", function(topic) {
-    const match = String(topic || '').trim().match(/^Lab\s+(\d+)\b/i);
-    return match ? `lab_${match[1].padStart(2, '0')}.html` : '';
+    const match = String(topic || '').trim().match(/^(Lab|Homework)\s+(\d+)\b/i);
+    return match ? `${match[1].toLowerCase()}_${match[2].padStart(2, '0')}.html` : '';
   });
 
   // Get assignment label class based on type
