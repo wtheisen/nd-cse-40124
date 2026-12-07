@@ -105,7 +105,7 @@
 
                                 {% if is_cancelled %}
                                     <i class="text-muted">{{ topic }}</i>
-                                {% elif 'exam' in day.topics | lower %}
+                                {% elif 'exam' in day.topics | lower or 'presentation' in day.topics | lower %}
                                     <i class="text-danger">{{ day.topics }}</i>
                                 {% elif day.topics | labPage %}
                                     <a href="{{ day.topics | labPage }}" class="label label-lab">{{ day.topics }}</a>
