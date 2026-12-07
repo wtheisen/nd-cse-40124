@@ -26,9 +26,9 @@ feedback, from the classical foundations of reinforcement learning to the method
 modern large language models. The first half builds up tabular and deep RL (bandits, MDPs, dynamic
 programming, TD learning, DQN, policy gradients, PPO, and SAC). The second half turns to learning from
 data and preferences, and to RL for language models: RLHF, DPO, RL with verifiable rewards, and
-reasoning models. In the weekly labs, students implement these algorithms from scratch in PyTorch, finishing
-by post-training <a href="https://github.com/wtheisen/irishQwen">irishQwen</a>, a small language model
-whose code they can read end to end.</p>
+reasoning models. In the weekly labs, students implement these algorithms from scratch in PyTorch, teaching agents to play
+games: Atari, Connect Four, a text game played by <a href="https://github.com/wtheisen/irishQwen">irishQwen</a>, and finally
+Kolkhoz, a four-player trick-taking card game.</p>
 
 <p><strong>Prerequisite:</strong> CSE 30124 (Introduction to Artificial Intelligence) or equivalent
 experience with machine learning and PyTorch.</p>
@@ -46,7 +46,7 @@ reason about them with value functions and the Bellman equations.</p>
 policy gradients, actor-critic methods, PPO, and SAC.</p>
 </li>
 <li>
-<p><strong>Post-train</strong> a language model with reward modeling, RLHF, DPO, and GRPO.</p>
+<p><strong>Train</strong> game-playing agents with self-play and search, and post-train a language model with RL.</p>
 </li>
 <li>
 <p><strong>Diagnose</strong> why RL training fails: high-variance gradients, instability, distribution
@@ -104,7 +104,7 @@ shift, and reward hacking.</p>
             </tr>
             <tr>
                 <td><span class="label label-caution">Lab</span> Labs</td>
-                <td class="text-center">11 &times; 10</td>
+                <td class="text-center">10 &times; 11</td>
             </tr>
             <tr>
                 <td><span class="label label-danger">Exam</span> Midterm (includes points for turning in the practice packet)</td>
@@ -179,7 +179,7 @@ shift, and reward hacking.</p>
             <p>
             <ul>
             <li><p><b>Readings</b> are due at <b>11:30 AM</b> (the start of class) on the <b>day</b> of the due date.</p></li>
-            <li><p><b>Labs</b> are released on the day listed in the schedule and are due at <b>midnight</b> one week later.</p></li>
+            <li><p><b>Labs</b> are released on the day listed in the schedule and are due at <b>midnight</b> one week later (Lab 10, Kolkhoz, gets two weeks).</p></li>
             <li><p><b>Project milestones</b> are due at <b>midnight</b> on the day listed in the schedule; the final report is due during finals week.</p></li>
             </ul>
             </p>
