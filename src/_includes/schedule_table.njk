@@ -168,7 +168,9 @@
                                             {% set assignment_label = 'primary' %}
                                         {% elif 'primer' in assignment_type %}
                                             {% set assignment_label = 'success' %}
-                                        {% elif 'homework' in assignment_type or 'assignment' in assignment_type or 'project' in assignment_type %}
+                                        {% elif 'project' in assignment_type %}
+                                            {% set assignment_label = 'danger' %}
+                                        {% elif 'homework' in assignment_type or 'assignment' in assignment_type %}
                                             {% set assignment_label = 'caution' %}
                                         {% endif %}
                                     {% endif %}
