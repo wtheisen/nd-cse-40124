@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" font-family="Arial, Helvetica, sans-serif" class="teaser-svg" role="img" aria-label="The reinforcement learning loop: the agent takes action a_t in the environment, which returns state s_t+1 and reward r_t+1">
+<style>/* Light colours are the attributes; the site inlines this SVG (index.njk), so these follow its theme toggle. */
+html[data-theme="gruvbox-dark"] .teaser-svg [fill="#333"], html[data-theme="gruvbox-dark"] .teaser-svg marker path { fill: #ebdbb2; }
+html[data-theme="gruvbox-dark"] .teaser-svg line { stroke: #a89984; }
+html[data-theme="gruvbox-dark"] .teaser-svg rect[stroke="#444"], html[data-theme="gruvbox-dark"] .teaser-svg path[stroke="#444"] { stroke: #d5c4a1; }
+html[data-theme="gruvbox-dark"] .teaser-svg rect[fill="#fff"] { fill: #282828; }
+html[data-theme="gruvbox-dark"] .teaser-svg circle[fill="#fff"] { fill: #1d2021; }
+html[data-theme="gruvbox-dark"] .teaser-svg circle { stroke: #1d2021; }</style>
 <defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0,0 L14,7 L0,14 z" fill="#444"/></marker></defs>
 <rect x="20" y="60" width="200" height="180" rx="14" fill="#fff" stroke="#444" stroke-width="2"/>
 <text x="120.0" y="88" font-size="20" text-anchor="middle" fill="#333" font-weight="bold">Agent</text>
