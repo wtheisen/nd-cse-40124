@@ -125,8 +125,8 @@ html[data-theme="gruvbox-dark"] .teaser-svg circle { stroke: #1d2021; }</style>
 <circle cx="492.4" cy="212.0" r="7.5" fill="#F58C7C" stroke="#444" stroke-width="1"/>
 <circle cx="517.2" cy="212.0" r="7.5" fill="#FFD45C" stroke="#444" stroke-width="1"/>
 <circle cx="542.0" cy="212.0" r="7.5" fill="#fff" stroke="#444" stroke-width="1"/>
-<path d="M120.0,60 C120.0,10 480.0,10 480.0,56" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M120,60 V40 C120,14 480,14 480,40 V56" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#ah)"/>
 <text x="300.0" y="54" font-size="18" text-anchor="middle" fill="#333">action <tspan font-style="italic">a</tspan><tspan font-size="12" dy="4" font-style="italic">t</tspan></text>
-<path d="M480.0,240 C480.0,292 120.0,292 120.0,244" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M480,240 V260 C480,284 120,284 120,260 V244" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#ah)"/>
 <text x="300.0" y="266" font-size="18" text-anchor="middle" fill="#333">state <tspan font-style="italic">s</tspan><tspan font-size="12" dy="4" font-style="italic">t+1</tspan><tspan dy="-4">,&#160;reward&#160;</tspan><tspan font-style="italic" dx="5">r</tspan><tspan font-size="12" dy="4" font-style="italic">t+1</tspan></text>
 </svg>
